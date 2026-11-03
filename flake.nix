@@ -150,6 +150,7 @@
               bison
               cargo
               clang
+              clippy
               cpio
               elfutils
               flex
@@ -169,6 +170,7 @@
               python3Minimal
               rsync
               rustc
+              rustfmt
               ubootTools
               zlib
               zstd
