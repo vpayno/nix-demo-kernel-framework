@@ -271,6 +271,18 @@ Patch:  1056_linux-6.18.57.patch
 From:   https://www.kernel.org
 Desc:   Linux 6.18.57
 
+Patch:  1057_linux-6.18.58.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.18.58
+
+Patch:  1058_linux-6.18.59.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.18.59
+
+Patch:  1059_linux-6.18.60.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.18.60
+
 Patch:  1510_fs-enable-link-security-restrictions-by-default.patch
 From:   http://sources.debian.net/src/linux/3.16.7-ckt4-3/debian/patches/debian/fs-enable-link-security-restrictions-by-default.patch/
 Desc:   Enable link security restrictions by default.
