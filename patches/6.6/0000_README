@@ -679,6 +679,14 @@ Patch:  1158_linux-6.6.159.patch
 From:   https://www.kernel.org
 Desc:   Linux 6.6.159
 
+Patch:  1159_linux-6.6.160.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.6.160
+
+Patch:  1160_linux-6.6.161.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.6.161
+
 Patch:  1510_fs-enable-link-security-restrictions-by-default.patch
 From:   http://sources.debian.net/src/linux/3.16.7-ckt4-3/debian/patches/debian/fs-enable-link-security-restrictions-by-default.patch
 Desc:   Enable link security restrictions by default.
