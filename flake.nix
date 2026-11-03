@@ -219,6 +219,10 @@
             program = "${pkgs-unstable.lib.getExe self.packages.${system}.fetchGentooPatches}";
           };
         };
+
+        checks = {
+        }
+        // self.packages.${system}; # build all packages during checks
       }
     );
 }
