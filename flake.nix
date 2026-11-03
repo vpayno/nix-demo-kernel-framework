@@ -110,11 +110,16 @@
 
                 read -r -a patches <<< "''${data[@]}"
 
+                declare -i j=0
+                declare -i max_jobs=100
                 for p in "''${patches[@]}"; do
                   printf "Downloading [%s]...\n" "''${src_url}''${p}"
-                  curl -sS --output ./patches/"''${kernel_version}"/"''${p}" "''${src_url}''${p}"
+                  curl -sS --output ./patches/"''${kernel_version}"/"''${p}" "''${src_url}''${p}" &
                   printf "\n"
+                  (( j+=1 ))
+                  (( max_jobs % j == 0 )) && wait
                 done
+                wait
 
                 git add ./patches/"''${kernel_version}"/
                 git commit -m "nix(overlay): update gentoo ''${kernel_version} kernel patches" ./patches/"''${kernel_version}"/ || true
