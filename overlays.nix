@@ -58,7 +58,7 @@ let
     ./patches/6.18/2991_libbpf_add_WERROR_option.patch
     ./patches/6.18/3000_Support-printing-firmware-info.patch
     ./patches/6.18/4567_distro-Gentoo-Kconfig.patch
-    ./patches/6.18/5010_enable-cpu-optimizations-universal.patch
+    # ./patches/6.18/5010_enable-cpu-optimizations-universal.patch
   ];
 
   overlayLinuxPatched = self: super: {

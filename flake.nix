@@ -88,6 +88,9 @@
               jq
             ];
             text = ''
+              # https://cgit.gentoo.org/proj/linux-patches.git/tree/?h=6.18
+              # https://github.com/graysky2/kernel_compiler_patch
+
               # lts kernel series
               declare -a kernel_versions=( "5.10" "5.15" "6.1" "6.6" "6.12" "6.18" )
               declare kernel_version
