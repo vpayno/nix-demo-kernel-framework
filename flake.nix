@@ -92,7 +92,7 @@
               # https://github.com/graysky2/kernel_compiler_patch
 
               # lts kernel series
-              declare -a kernel_versions=( "5.10" "5.15" "6.1" "6.6" "6.12" "6.18" )
+              declare -a kernel_versions=( "6.1" "6.6" "6.12" "6.18" )
               declare kernel_version
 
               for kernel_version in "''${kernel_versions[@]}"; do
