@@ -687,6 +687,26 @@ Patch:  1160_linux-6.6.161.patch
 From:   https://www.kernel.org
 Desc:   Linux 6.6.161
 
+Patch:  1161_linux-6.6.162.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.6.162
+
+Patch:  1162_linux-6.6.163.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.6.163
+
+Patch:  1163_linux-6.6.164.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.6.164
+
+Patch:  1164_linux-6.6.165.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.6.165
+
+Patch:  1165_linux-6.6.166.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.6.166
+
 Patch:  1510_fs-enable-link-security-restrictions-by-default.patch
 From:   http://sources.debian.net/src/linux/3.16.7-ckt4-3/debian/patches/debian/fs-enable-link-security-restrictions-by-default.patch
 Desc:   Enable link security restrictions by default.
@@ -710,10 +730,6 @@ Desc:	  prctl: Temporarily disable prctl(PR_SET_MDWE) on parisc
 Patch:  1900_btrfs-dev-mapper-name-soft-link-fix.patch
 From:	  https://lore.kernel.org/linux-btrfs/30aefd8b4e8c1f0c5051630b106a1ff3570d28ed.1735537399.git.wqu@suse.com/T/#u
 Desc:	  btrfs: prefer to use "/dev/mapper/name" soft link instead of "/dev/dm-*"
-
-Patch:  2000_BT-Check-key-sizes-only-if-Secure-Simple-Pairing-enabled.patch
-From:   https://lore.kernel.org/linux-bluetooth/20190522070540.48895-1-marcel@holtmann.org/raw
-Desc:   Bluetooth: Check key sizes only when Secure Simple Pairing is enabled. See bug #686758
 
 Patch:  2400_wifi-rtw89-88xb-firmware patch
 From:   https://bugs.gentoo.org/946802
