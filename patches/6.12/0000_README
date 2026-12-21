@@ -503,6 +503,38 @@ Patch:  1114_linux-6.12.115.patch
 From:   https://www.kernel.org
 Desc:   Linux 6.12.115
 
+Patch:  1115_linux-6.12.116.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.116
+
+Patch:  1116_linux-6.12.117.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.117
+
+Patch:  1117_linux-6.12.118.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.118
+
+Patch:  1118_linux-6.12.119.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.119
+
+Patch:  1119_linux-6.12.120.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.120
+
+Patch:  1120_linux-6.12.121.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.121
+
+Patch:  1121_linux-6.12.122.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.122
+
+Patch:  1122_linux-6.12.123.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.12.123
+
 Patch:  1500_fortify-copy-size-value-range-tracking-fix.patch
 From:   https://git.kernel.org/
 Desc:   fortify: Hide run-time copy size from value range tracking
@@ -530,10 +562,6 @@ Desc:   Address -Warray-bounds warnings
 Patch:  1730_parisc-Disable-prctl.patch
 From:   https://git.kernel.org/pub/scm/linux/kernel/git/deller/parisc-linux.git
 Desc:   prctl: Temporarily disable prctl(PR_SET_MDWE) on parisc
-
-Patch:  2000_BT-Check-key-sizes-only-if-Secure-Simple-Pairing-enabled.patch
-From:   https://lore.kernel.org/linux-bluetooth/20190522070540.48895-1-marcel@holtmann.org/raw
-Desc:   Bluetooth: Check key sizes only when Secure Simple Pairing is enabled. See bug #686758
 
 Patch:  2910_bfp-mark-get-entry-ip-as--maybe-unused.patch
 From:   https://www.spinics.net/lists/stable/msg604665.html
