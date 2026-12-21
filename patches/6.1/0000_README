@@ -807,6 +807,22 @@ Patch:  1190_linux-6.1.191.patch
 From:   https://www.kernel.org
 Desc:   Linux 6.1.191
 
+Patch:  1191_linux-6.1.192.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.1.192
+
+Patch:  1192_linux-6.1.193.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.1.193
+
+Patch:  1193_linux-6.1.194.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.1.194
+
+Patch:  1194_linux-6.1.195.patch
+From:   https://www.kernel.org
+Desc:   Linux 6.1.195
+
 Patch:  1500_XATTR_USER_PREFIX.patch
 From:   https://bugs.gentoo.org/show_bug.cgi?id=470644
 Desc:   Support for namespace user.pax.* on tmpfs.
@@ -826,10 +842,6 @@ Desc:   crypto: nx: fix nx_crypto_ctx_exit argument
 Patch:  1700_sparc-address-warray-bound-warnings.patch
 From:		https://github.com/KSPP/linux/issues/109
 Desc:		Address -Warray-bounds warnings 
-
-Patch:  2000_BT-Check-key-sizes-only-if-Secure-Simple-Pairing-enabled.patch
-From:   https://lore.kernel.org/linux-bluetooth/20190522070540.48895-1-marcel@holtmann.org/raw
-Desc:   Bluetooth: Check key sizes only when Secure Simple Pairing is enabled. See bug #686758
 
 Patch:  2010_Fix_randomize_layout_crash_in_struct_neigh.patch
 From:   https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net.git/commit/?id=45b3fae4675d
